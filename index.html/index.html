@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b16">
+<meta name="description" content="Clan Manager — manage your clan, members, wars and player performance.">
+<title>Clan Manager — Official App</title><link rel="icon" href="assets/logo.png">
+<style>
+:root{color-scheme:dark;--muted:#a9aec4;--line:rgba(255,255,255,.15)}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:#f7f7ff;font-family:Inter,system-ui,Arial,sans-serif;background:radial-gradient(ellipse at 50% -10%,#5b4bbd66,transparent 48%),radial-gradient(circle at 8% 75%,#1280a629,transparent 30%),radial-gradient(circle at 95% 60%,#8143d233,transparent 30%),#080a13}
+.wrap{width:min(1100px,calc(100% - 36px));margin:auto}header{display:flex;justify-content:space-between;align-items:center;padding:24px 0}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.5px}.brand img{width:42px;height:42px;border-radius:13px}.pill{border:1px solid var(--line);background:#ffffff0d;padding:9px 14px;border-radius:99px;color:#d8d9e8;font-size:12px;backdrop-filter:blur(18px)}
+main{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:54px;padding:72px 0 82px}.eyebrow{color:#c9bbff;font-size:12px;font-weight:800;letter-spacing:1.7px}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#70e5c1;box-shadow:0 0 14px #70e5c1;margin-right:8px}
+h1{font-size:clamp(46px,7vw,78px);line-height:.98;letter-spacing:-4px;margin:20px 0}h1 span{background:linear-gradient(100deg,#fff,#c5b6ff 58%,#73dce9);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{color:var(--muted);font-size:17px;line-height:1.8;max-width:520px}
+.actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}.btn{display:inline-flex;justify-content:center;align-items:center;padding:15px 21px;border-radius:15px;text-decoration:none;font-weight:800;transition:.25s}.primary{color:white;background:linear-gradient(120deg,#7658ed,#9b65ef 55%,#5c9de9);box-shadow:0 10px 35px #7658ed55,inset 0 1px 0 #ffffff70;border:1px solid #ffffff35}.secondary{color:#e8e7f5;border:1px solid var(--line);background:#ffffff0f;backdrop-filter:blur(18px)}.btn:hover{transform:translateY(-3px);filter:brightness(1.12)}.note{margin-top:14px;color:#8991aa;font-size:12px}
+.visual{display:flex;justify-content:center;position:relative}.orb{position:absolute;width:280px;height:280px;border-radius:50%;background:#7658ed55;filter:blur(75px);top:15%}.app-card{width:min(100%,360px);position:relative;padding:30px;text-align:center;border:1px solid #ffffff33;border-radius:34px;background:linear-gradient(145deg,#ffffff26,#ffffff09);box-shadow:0 35px 100px #0009,inset 0 1px 0 #ffffff45;backdrop-filter:blur(28px)}.app-icon{width:155px;height:155px;object-fit:cover;border-radius:35px;box-shadow:0 20px 50px #0009,0 0 45px #48cde333}.app-card h2{margin:22px 0 8px;font-size:25px}.app-card p{margin:0;color:var(--muted);font-size:13px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:25px}.stat{padding:13px 5px;border-radius:15px;background:#05081455;border:1px solid #ffffff17}.stat b{display:block;font-size:12px}.stat small{color:#8991aa;font-size:10px}
+.features{padding:0 0 70px}.section-title{text-align:center;font-size:25px;margin:0 0 22px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{padding:22px;border:1px solid var(--line);border-radius:21px;background:#ffffff0d;backdrop-filter:blur(20px)}.ico{font-size:23px}.feature h3{font-size:15px;margin:13px 0 7px}.feature p{color:var(--muted);font-size:12px;line-height:1.65;margin:0}footer{border-top:1px solid #ffffff17;padding:22px 0 30px;color:#747b92;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){main{grid-template-columns:1fr;padding:48px 0 58px;gap:40px}.visual{order:-1}.app-card{max-width:310px;padding:24px}.app-icon{width:130px;height:130px}h1{letter-spacing:-2.5px}.grid{grid-template-columns:1fr}header{padding:17px 0}}
+</style></head><body><div class="wrap">
+<header><div class="brand"><img src="assets/logo.png" alt="Clan Manager logo">CLAN MANAGER</div><div class="pill">OFFICIAL APP</div></header>
+<main><section><div class="eyebrow"><span class="dot"></span>YOUR CLAN. YOUR LEGACY.</div><h1>Manage your clan.<br><span>Own the war.</span></h1>
+<p class="lead">One place to manage your clan members, follow war performance and keep your clan history organised.</p>
+<div class="actions"><a class="btn primary" id="downloadBtn" href="#" onclick="return downloadApp(event)">↓ &nbsp;Download APK</a><a class="btn secondary" href="#features">Explore features</a></div>
+<div class="note" id="downloadNote">Android app · APK download</div></section>
+<section class="visual"><div class="orb"></div><div class="app-card"><img class="app-icon" src="assets/logo.png" alt="Clan Manager app icon"><h2>Clan Manager</h2><p>Clan Management &amp; War Performance Tracker</p><div class="stats"><div class="stat"><b>MEMBERS</b><small>Roster</small></div><div class="stat"><b>WARS</b><small>History</small></div><div class="stat"><b>STATS</b><small>Performance</small></div></div></div></section></main>
+<section class="features" id="features"><h2 class="section-title">Everything your clan needs</h2><div class="grid">
+<article class="feature"><div class="ico">⚔️</div><h3>War Tracking</h3><p>Keep your war activity and previous war records together.</p></article>
+<article class="feature"><div class="ico">👥</div><h3>Member Management</h3><p>View your clan roster and keep player details organised.</p></article>
+<article class="feature"><div class="ico">📊</div><h3>Performance Stats</h3><p>Follow player performance, rankings and clan progress.</p></article></div></section>
+<footer><span>© <span id="year"></span> Clan Manager</span><span>Made for the clan community</span></footer></div>
+<script>
+const APK_DOWNLOAD_URL="Clan-Manager-1.0.apk";
+function downloadApp(e){if(!APK_DOWNLOAD_URL||APK_DOWNLOAD_URL.includes("PASTE_YOUR_")){e.preventDefault();document.getElementById("downloadNote").textContent="APK link not added yet. Upload your APK to GitHub Releases, then add its link in index.html.";return false;}e.currentTarget.href=APK_DOWNLOAD_URL;return true;}
+document.getElementById("year").textContent=new Date().getFullYear();
+</script></body></html>
